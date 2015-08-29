@@ -45,3 +45,25 @@ Simulação 200 passos (de 800 a 1000) sem nenhum plot
     real	0m6.724s
     user	0m6.274s
     sys	0m0.052s
+
+======
+
+6000 particles; 100 steps
+
+1) cores = 4; multicore
+
+real	0m16.677s
+user	0m40.661s
+sys	0m2.524s
+
+2) cores = 4; multithread
+
+real	0m54.164s
+user	0m49.996s
+sys	0m4.284s
+
+3) singlecore
+
+real	0m33.105s
+user	0m32.516s
+sys	0m0.067s
